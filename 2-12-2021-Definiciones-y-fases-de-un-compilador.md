@@ -49,6 +49,19 @@ Máquina abstracta:
 
 **Verifica que el código tenga sentido**
 - Ya con la sintaxis verificada busca que no hayan inconsistencias (como asignar un char a un int)
+- Busca disminuir la ambigüedad
 
+### Optimización
+
+- Busca que el programa use de manera más eficiente los recursos de la maquina 
+- Automáticamente se modifican los programas de tal manera que:
+   - Se ejecutan de forma más eficiente y rápida
+   - Use menos memoria 
+- Todo esto sin modificar el comportamiento original
+
+### Generación de código
+
+- Generalmente en ensamblador
+- Traducción a otro lenguaje
 
 
