@@ -17,3 +17,7 @@ fracción = (´.´dígitos)? `[significa que hay un carácter punto seguido de d
 Mximal Munch: cuando un token se puede asignar a dos tokenclass, se toma el más largo
 
 Si un token no entra en una clase, se debe dar un error
+
+
+***
+`En el video se dan ejemplos de como formar expresiones regulares`
