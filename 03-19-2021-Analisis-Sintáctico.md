@@ -39,8 +39,17 @@ S->(S)
 * 2 terminales {"(",")"}
 * Un no terminal "S"
 
-S-> epsilon
+S-> epsilón
 
 
 [No terminales] -> [producciones]
 
+Las producciones pueden ser leídas como un tipo de reglas
+
+Los terminales deben ser tokens del lenguaje
+
+* Una derivación es una secuencia de producciones
+* Una derivacion puede ser dibujada como un arból
+   * La raiz es el símbolo inical
+   * Las hojas son terminales
+ 
